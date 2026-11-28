@@ -2,6 +2,9 @@
 
 Dated entries of what changed (newest first). Each publish with a message adds a line here.
 
+## 2026-11-28
+- 08:57 ET: Listings refresh r27: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; bigland/cavefalls/perm refreshed (r27-2026-11-28)
+
 ## 2026-11-27
 - 00:15 ET: Listings refresh r26: +0 new, -35 sold/off-market, 21 price drops, 22 price changes; bigland/cavefalls/perm refreshed (r26-2026-11-26)
 
