@@ -2,6 +2,9 @@
 
 Dated entries of what changed (newest first). Each publish with a message adds a line here.
 
+## 2026-12-07
+- 16:46 ET: Weekly sweep 2026-12-07: +0 new, -23 sold/off-market, 11 price drops, 11 price changes; perm RN jobs NOT refreshed (collector failed or scrape too small; previous list kept) (weekly sweep r29-2026-12-07)
+
 ## 2026-12-02
 - 06:26 ET: Listings refresh 2026-12-02: -3 sold/off-market, 4 price drops (confirmed at source on realtor.com)
 - 06:26 ET: Listings refresh 2026-12-02: -3 sold/off-market, 4 price drops (confirmed at source on realtor.com)
