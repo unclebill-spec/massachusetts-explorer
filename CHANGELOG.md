@@ -2,6 +2,9 @@
 
 Dated entries of what changed (newest first). Each publish with a message adds a line here.
 
+## 2026-12-10
+- 10:31 ET: Weekly sweep 2026-12-08 (resumed Dec 10): +0 new, -3 off-market (2R Old Chester Rd Blandford, 2155 Route 2 Charlemont, 245 Albee Rd Uxbridge); 3 price drops (50 Bellevue Ave Springfield $365,000 -> $349,000, 27 Dora Dr #B Taunton $529,000 -> $519,000, 49 Liberty St Lowell $564,900 -> $544,900); 1 price increase (55 Hollow Rd Wales $300,000 -> $400,000, per Zillow recheck); perm RN jobs on map 2699->2709 (Sturdy 26 kept from Dec 7 because its scrape was far below; MGB, BILH, UMass, Dana-Farber, Tufts, BMC, South Shore kept by guard)
+
 ## 2026-12-07
 - 16:46 ET: Weekly sweep 2026-12-07: +0 new, -23 sold/off-market, 11 price drops, 11 price changes; perm RN jobs NOT refreshed (collector failed or scrape too small; previous list kept) (weekly sweep r29-2026-12-07)
 
