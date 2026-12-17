@@ -2,6 +2,10 @@
 
 Dated entries of what changed (newest first). Each publish with a message adds a line here.
 
+
+## 2026-12-16
+- 19:49 ET: Webhook refresh 2026-12-16: 1 price drop, -1 sold; perm RN jobs kept
+
 ## 2026-12-15
 - 19:55 ET: Weekly sweep 2026-12-15: +0 new, -36 sold/off-market, 17 price drops, 17 price changes; perm RN jobs 2487->1516 (weekly sweep r31-2026-12-15)
 
