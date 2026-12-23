@@ -3,6 +3,12 @@
 Dated entries of what changed (newest first). Each publish with a message adds a line here.
 
 
+## 2026-12-23
+- 08:40 ET: Webhook refresh 2026-12-23: removed sold 9 Redmond Ln, Pittsfield (435000); perm RN jobs refreshed (Mass General Brigham, BMC, Dana-Farber, UMass, South Shore recovered)
+
+## 2026-12-22
+- 14:16 ET: Weekly sweep 2026-12-22: +0 new, -0 sold/off-market, 0 price drops, 0 price changes; perm RN jobs NOT refreshed (collector failed or scrape too small; previous list kept) (weekly sweep r32-2026-12-22)
+
 ## 2026-12-16
 - 19:49 ET: Webhook refresh 2026-12-16: 1 price drop, -1 sold; perm RN jobs kept
 
