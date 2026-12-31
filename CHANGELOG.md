@@ -3,6 +3,12 @@
 Dated entries of what changed (newest first). Each publish with a message adds a line here.
 
 
+## 2026-12-30
+- 20:41 ET: Webhook refresh 2026-12-30: removed sold 117 Carson Ave, Dalton (364900); published 7 Realtor-confirmed price drops staged Dec 29; kept 300 Lynn Shore Dr Apt 307, Lynn (older 2012 sold record); perm RN jobs refreshed
+
+## 2026-12-29
+- 14:36 ET: Weekly sweep 2026-12-29: +0 new, -0 sold/off-market, 7 price drops, 7 price changes; perm RN jobs NOT refreshed (collector failed or scrape too small; previous list kept) (weekly sweep r33-2026-12-29)
+
 ## 2026-12-23
 - 08:40 ET: Webhook refresh 2026-12-23: removed sold 9 Redmond Ln, Pittsfield (435000); perm RN jobs refreshed (Mass General Brigham, BMC, Dana-Farber, UMass, South Shore recovered)
 
